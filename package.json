@@ -1,0 +1,30 @@
+{
+  "name": "aura-life-os",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite\" \"node server.js\"",
+    "dev:web": "vite",
+    "dev:api": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "pdfjs-dist": "^4.10.38",
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "openai": "latest",
+    "googleapis": "^144.0.0",
+    "plaid": "^30.0.0",
+    "concurrently": "^9.1.2"
+  },
+  "devDependencies": {}
+}
